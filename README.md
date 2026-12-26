@@ -2,6 +2,12 @@
 
 Build reusable 2D characters with rigs, interchangeable skins and timed actions.
 
+## Bundle URL
+
+```text
+https://cdn.jsdelivr.net/gh/Script-Frame/sframe-character-sdk@v1.0.1/dist/sframe-character-sdk.min.js
+```
+
 ## Usage
 
 Merge the [Character import map](dist/character-importmap.json) into the document head before any modules.
