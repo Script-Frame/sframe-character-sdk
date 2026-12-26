@@ -1,6 +1,6 @@
 {
   "name": "sframe-character-sdk",
-  "version": "1.0.1",
+  "version": "2.0.0-dev.0",
   "private": true,
   "type": "module",
   "exports": "./dist/sframe-character-sdk.min.js"

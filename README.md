@@ -5,7 +5,7 @@ Build reusable 2D characters with rigs, interchangeable skins and timed actions.
 ## Bundle URL
 
 ```text
-https://cdn.jsdelivr.net/gh/Script-Frame/sframe-character-sdk@v1.0.1/dist/sframe-character-sdk.min.js
+https://cdn.jsdelivr.net/gh/Script-Frame/sframe-character-sdk@v2.0.0-dev.0/dist/sframe-character-sdk.min.js
 ```
 
 ## Usage
