@@ -19,4 +19,8 @@ Use one rig per actor instance. Pass the rig, channels and color slots to create
 
 This repository contains the browser build. Download the bundle and import map from the same release. Verify the files against SHA256SUMS from this directory.
 
-Copyright (c) 2026 2noScript. Includes Zod under the [MIT license](ZOD-LICENSE.txt).
+## Copyright
+
+[SFrame Character SDK](LICENSE) © 2026 2noScript.
+
+The included Zod dependency has its own [MIT license](third-party/zod/LICENSE.txt). The Zod copyright notice applies to that dependency.
