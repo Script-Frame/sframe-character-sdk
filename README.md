@@ -4,10 +4,10 @@ Browser ESM distribution for 2D characters, rigs, skins and performance. The hos
 
 ## Load the SDK
 
-Merge [the versioned imports and integrity entries](dist/character-importmap.json) into a single inline import map in the document head before any modules. Use the [pinned browser module](https://cdn.jsdelivr.net/gh/2noScript/sframe-character@v0.1.0-dev.0/dist/sframe-character.min.js) for all actors in a Comp.
+Merge [the versioned imports and integrity entries](dist/character-importmap.json) into a single inline import map in the document head before any modules. Use the [pinned browser module](https://cdn.jsdelivr.net/gh/2noScript/sframe-character-sdk@v0.1.0-dev.1/dist/sframe-character-sdk.min.js) for all actors in a Comp.
 
 ```js
-import { HumanRig, HumanFaceRig } from "sframe-character"
+import { HumanRig, HumanFaceRig } from "sframe-character-sdk"
 
 const rig = new HumanRig({}, {face: new HumanFaceRig()})
 console.log(rig.getPart("head").id)
